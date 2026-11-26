@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **kotlin**
 
-- 📫 How to reach me **anggiaaantn@gmail.com**
+- 📫 How to reach me **anggiaintanw@gmail.com**
 
 - ⚡ Fun fact **I'm a directioners 😆**
 

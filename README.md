@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <img alt="Coding" width="400" src="https://media.tenor.com/QVC1Nmb9TwUAAAAi/coding.gif" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=anggiaintan&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Android-Studio-3DDC84?style=flat&logo=android&logoColor=white" alt="Android" />
